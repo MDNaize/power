@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tok-elektrik-spb.ruralgala8.chatgpt.site/sitemap.xml

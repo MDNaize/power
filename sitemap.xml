@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://tok-elektrik-spb.ruralgala8.chatgpt.site/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://tok-elektrik-spb.ruralgala8.chatgpt.site/assets/elektrik-diagnostika-shchita-spb.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tok-elektrik-spb.ruralgala8.chatgpt.site/assets/ustanovka-rozetok-spb.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tok-elektrik-spb.ruralgala8.chatgpt.site/assets/montazh-trekovogo-sveta-spb.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tok-elektrik-spb.ruralgala8.chatgpt.site/assets/instrumenty-elektrika-spb.webp</image:loc>
+    </image:image>
+  </url>
+</urlset>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="grid" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M52 0H0v52" fill="none" stroke="#fff" stroke-opacity=".045"/>
+    </pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="13" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="630" rx="34" fill="#0e1116"/>
+  <rect width="1200" height="630" rx="34" fill="url(#grid)"/>
+  <circle cx="1015" cy="125" r="260" fill="#ffd33d" opacity=".045"/>
+  <path d="M740 530V382h52v-71l50-42 50 42V191h92v62h58V132h74v89h49v-59h101v126h63v-86h74v328" fill="none" stroke="#fff" stroke-opacity=".11" stroke-width="3"/>
+  <path d="M755 220h230v-54h146M985 166v162h141v110" fill="none" stroke="#ffd33d" stroke-width="4" stroke-linecap="round" stroke-dasharray="9 12"/>
+  <circle cx="985" cy="166" r="20" fill="#ffd33d" opacity=".14" filter="url(#glow)"/><circle cx="985" cy="166" r="8" fill="#ffd33d"/>
+  <circle cx="1126" cy="438" r="20" fill="#6ee7d8" opacity=".14" filter="url(#glow)"/><circle cx="1126" cy="438" r="8" fill="#6ee7d8"/>
+  <g transform="translate(70 68)">
+    <circle cx="29" cy="29" r="27" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+    <path d="M18 29h22" stroke="#ffd33d" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="35" cy="29" r="4" fill="#0e1116"/>
+    <text x="75" y="25" fill="#fff" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="2">ЛИНИЯ 220</text>
+    <text x="75" y="48" fill="#aab2be" font-family="Arial, sans-serif" font-size="15" letter-spacing="1">ЭЛЕКТРИК · ПЕТЕРБУРГ</text>
+  </g>
+  <text x="70" y="270" fill="#fff" font-family="Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="-4">Электрика</text>
+  <text x="70" y="355" fill="#ffd33d" font-family="Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="-4">без сюрпризов</text>
+  <text x="75" y="414" fill="#b8c0ca" font-family="Arial, sans-serif" font-size="25">Квартира · частный дом · Санкт‑Петербург</text>
+  <rect x="70" y="482" width="273" height="65" rx="14" fill="#ffd33d"/>
+  <text x="207" y="523" text-anchor="middle" fill="#0e1116" font-family="Arial, sans-serif" font-size="20" font-weight="700">ЛИНИЯ 220</text>
+</svg>
